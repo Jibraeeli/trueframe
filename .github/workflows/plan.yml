@@ -76,7 +76,7 @@ jobs:
 
       - name: Comment the cost difference
         if: env.INFRACOST_API_KEY != ''
-        uses: infracost/actions/diff@a5783eb98adc93aa7a0049fce0abb06fdd30770a # v5.0.1
+        uses: infracost/actions/diff@57439dfedd082925ec2ea437469312b772518f17 # v5.0.2
         with:
           api-key: ${{ env.INFRACOST_API_KEY }}
           base-path: base
